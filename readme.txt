@@ -4,7 +4,7 @@ Tags: security, monitoring, updates, vulnerabilities, multisite
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 2.0.5
+Stable tag: 2.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,7 +60,8 @@ Alternatively define `CMS_OBSERVER_API_URL` and `CMS_OBSERVER_TOKEN` as constant
 environment variables. They take precedence over the settings page (environment variable first), so a shared
 `wp-config.php` can serve several environments.
 
-For Composer based setups the plugin is also available as `portrino/cms-observer-client-wordpress`.
+For Composer based setups the plugin is also available as `portrino/cms-observer-client-wordpress` (recommended,
+it replaces `wpackagist-plugin/cms-observer-client`).
 
 == Frequently Asked Questions ==
 
@@ -80,6 +81,11 @@ WP-Cron only runs when the site gets visits. On sites with low traffic, or with 
 a system cron job, or run `wp cms-observer push` from one.
 
 == Changelog ==
+
+= 2.0.6 =
+* Composer: `portrino/cms-observer-client-wordpress` replaces `wpackagist-plugin/cms-observer-client`, so a project
+  can't end up with both in the same plugin directory.
+* WordPress.org banner and icon.
 
 = 2.0.5 =
 * First release on WordPress.org. Updates now come from WordPress.org; installations of 2.0.4 or older look for
